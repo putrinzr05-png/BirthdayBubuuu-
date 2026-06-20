@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy birthday, my favorite person 🤍✨</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffd6e7;
+    font-family:Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.box{
+    background:white;
+    width:100%;
+    max-width:700px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(255,105,180,.3);
+    text-align:center;
+}
+
+h1{
+    color:#ff4d88;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:17px;
+    color:#555;
+    line-height:1.8;
+}
+
+.photo{
+    width:220px;
+    max-width:100%;
+    border-radius:20px;
+    box-shadow:0 0 15px pink;
+}
+
+.music-box{
+    background:#222;
+    color:white;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    width:100%;
+    max-width:280px;
+    margin:25px auto;
+    padding:10px;
+}
+
+.music-box img{
+    width:45px;
+    height:45px;
+    border-radius:8px;
+}
+
+.music-box h3{
+    margin:0;
+    font-size:14px;
+}
+
+.music-box p{
+    margin:2px 0;
+    font-size:12px;
+    color:#bbb;
+}
+
+.music-box button{
+    margin-left:auto;
+    width:38px;
+    height:38px;
+    border:none;
+    border-radius:50%;
+    background:white;
+    cursor:pointer;
+}
+
+input{
+    width:80%;
+    max-width:250px;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid pink;
+    outline:none;
+    font-size:16px;
+}
+
+button{
+    padding:12px 24px;
+    border:none;
+    border-radius:20px;
+    background:#ff6b9d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#ff4d88;
+}
+
+.fade{
+    animation:fade .8s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:600px){
+
+    h1{
+        font-size:24px;
+    }
+
+    p{
+        font-size:15px;
+    }
+
+    .photo{
+        width:180px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="login" class="box fade">
+
+<h1>For you 🤍</h1>
+
+<p>Masukkan password dulu yaa ✨</p>
+
+<br>
+
+<input type="password" id="pass" placeholder="Password">
+
+<br><br>
+
+<button onclick="cekPassword()">
+Masuk 🤍
+</button>
+
+</div>
+
+
+
+<div id="ucapan" class="box fade" style="display:none;">
+
+<h1>Happy birthday, my favorite person 🤍✨</h1>
+
+<img src="foto.jpg" class="photo" alt="Foto Kita">
+
+<div class="music-box">
+
+<img src="foto.jpg">
+
+<div>
+
+<h3>Lagu Kita 🤍</h3>
+
+<p>Favorite song</p>
+
+</div>
+
+<audio id="song">
+<source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('song').play()">
+▶
+</button>
+
+</div>
+
+<p>
+
+Today is your special day, and I just want to say thank you for coming into my life.
+Thank you for all the little things you do, for your time, your effort, and for always trying your best.
+
+<br><br>
+
+Aku bersyukur banget bisa kenal kamu dan punya kesempatan buat jalan bareng sama kamu sampai sekarang.
+Semoga di umur kamu yang baru ini, kamu selalu diberikan kebahagiaan, kesehatan, dilancarkan semua urusannya, dan semua impian kamu bisa tercapai.
+
+<br><br>
+
+I hope you always remember that you are loved and appreciated.
+Jangan lupa buat selalu percaya sama diri kamu sendiri ya, karena aku bangga sama kamu dan semua proses yang kamu jalanin.
+
+<br><br>
+
+Thank you for being you.
+Thank you for being my home, my comfort, and someone who makes my days better.
+I'm lucky to have you.
+
+<br><br>
+
+Happy birthday, sayang. I love you so much 🤍🎂
+
+</p>
+
+</div>
+
+<script>
+
+function cekPassword(){
+
+let password=document.getElementById("pass").value;
+
+if(password=="080426"){
+
+document.getElementById("login").style.display="none";
+
+document.getElementById("ucapan").style.display="block";
+
+document.getElementById("song").play();
+
+}else{
+
+alert("Password salah 😭");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
